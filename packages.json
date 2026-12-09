@@ -36,7 +36,19 @@
         "package": "HMMpa",
         "url": "https://github.com/bips-hb/HMMpa"
     },
+    {
+        "package": "pediatric.zcalc",
+        "url": "https://github.com/bips-hb/pediatric.zcalc"
+    },
     // Not on CRAN
+    {
+        "package": "dsApply",
+        "url": "https://github.com/bips-hb/dsApply"
+    },
+    {
+        "package": "dsApplyClient",
+        "url": "https://github.com/bips-hb/dsApplyClient"
+    },
     {
         "package": "batchlasso",
         "url": "https://github.com/bips-hb/batchlasso"
@@ -56,10 +68,6 @@
     {
         "package": "ggiraphAlluvial",
         "url": "https://github.com/bips-hb/ggiraphAlluvial"
-    },
-    {
-        "package": "IDEFICS.scalc",
-        "url": "https://github.com/bips-hb/IDEFICS_scalc"
     },
     {
         "package": "pvm",
